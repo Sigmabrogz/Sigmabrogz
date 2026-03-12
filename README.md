@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Sigmabrogz/Sigmabrogz/main/sigma-banner.png" width="100%" alt="Sigma Banner"/>
+
 # I Build Therefore I Am
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;Open+Source+Contributor;Building+in+Public;Ship+Fast%2C+Learn+Faster" alt="Typing SVG" />
